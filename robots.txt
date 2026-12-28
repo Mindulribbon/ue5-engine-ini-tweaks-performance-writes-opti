@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mindulribbon.github.io/ue5-engine-ini-tweaks-performance-writes-opti/sitemap.xml
